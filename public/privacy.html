@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מדיניות פרטיות — יזכור</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 24px;
+      color: #222;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    h1 { font-size: 28px; margin-bottom: 8px; }
+    h2 { font-size: 20px; margin-top: 32px; }
+    .subtitle { color: #555; font-size: 14px; margin-bottom: 32px; }
+    hr { border: none; border-top: 1px solid #ddd; margin: 40px 0; }
+    .ltr { direction: ltr; text-align: left; }
+    .ltr h1, .ltr h2 { text-align: left; }
+  </style>
+</head>
+<body>
+
+  <h1>מדיניות פרטיות — יזכור</h1>
+  <p class="subtitle">עדכון אחרון: יוני 2026</p>
+
+  <h2>מבוא</h2>
+  <p>
+    אפליקציית <strong>יזכור</strong> היא אפליקציית אינטרנט ו-PWA המיועדת לליווי תפילות אזכרה יהודיות.
+    הפרטיות שלך חשובה לנו. מדיניות זו מסבירה אילו נתונים (אם בכלל) נאספים בעת השימוש באפליקציה.
+  </p>
+
+  <h2>נתונים שאתה מזין</h2>
+  <p>
+    האפליקציה מאפשרת לך להזין שם הנפטר/ת, שם ההורה, מגדר ותאריך פטירה לצורך הצגת תפילות מותאמות אישית.
+    נתונים אלה:
+  </p>
+  <ul>
+    <li>נשמרים <strong>בדפדפן שלך בלבד</strong> (Redux state / localStorage) ואינם נשלחים לאף שרת.</li>
+    <li>ניתנים לשיתוף על-ידך באופן וולונטרי באמצעות קישור URL המכיל את הנתונים בפורמט מוצפן (LZ-string Base64) — השיתוף נעשה ישירות בין המשתמשים, ללא עבור בשרת.</li>
+    <li>נמחקים כאשר אתה סוגר את הדפדפן או מנקה את נתוני האתר.</li>
+  </ul>
+
+  <h2>נתונים שאיננו אוספים</h2>
+  <p>אפליקציית יזכור <strong>אינה</strong> אוספת:</p>
+  <ul>
+    <li>פרטי זיהוי אישיים (שם משתמש, כתובת דוא"ל, טלפון)</li>
+    <li>נתוני מיקום</li>
+    <li>נתוני שימוש, אנליטיקה או קוקיז</li>
+    <li>נתונים פיננסיים</li>
+  </ul>
+  <p>האפליקציה <strong>אינה</strong> מכילה פרסומות ואינה מוכרת נתונים לצדדים שלישיים.</p>
+
+  <h2>גישה ל-NFC (אנדרואיד)</h2>
+  <p>
+    הפונקציה האופציונלית לכתיבת תגית NFC מבקשת גישה לחומרת ה-NFC של המכשיר.
+    גישה זו משמשת אך ורק לכתיבת כתובת ה-URL של האזכרה לתגית — לא נקראים ולא נשמרים נתוני NFC אחרים.
+  </p>
+
+  <h2>שירותי צד שלישי</h2>
+  <p>
+    האפליקציה מתארחת על גבי Amazon CloudFront ו-Amazon S3.
+    ייתכן ששרתי Amazon יתעדו בקשות HTTP סטנדרטיות (כתובת IP, זמן גישה, כתובת URL) בהתאם
+    <a href="https://aws.amazon.com/privacy/">למדיניות הפרטיות של AWS</a>.
+    אין לנו גישה ליומנים אלה ואיננו משתמשים בהם.
+  </p>
+
+  <h2>ילדים</h2>
+  <p>
+    האפליקציה אינה מיועדת לילדים מתחת לגיל 13 ואיננו אוספים מידע מילדים ביודעין.
+  </p>
+
+  <h2>שינויים במדיניות</h2>
+  <p>
+    אם נשנה מדיניות זו, נעדכן את תאריך ה"עדכון אחרון" בראש הדף.
+    המשך השימוש באפליקציה לאחר שינוי מהווה הסכמה למדיניות המעודכנת.
+  </p>
+
+  <h2>צור קשר</h2>
+  <p>
+    לשאלות בנושא פרטיות: <a href="mailto:zwickelg@gmail.com">zwickelg@gmail.com</a>
+  </p>
+
+  <hr />
+
+  <div class="ltr">
+    <h1>Privacy Policy — Yizkor</h1>
+    <p class="subtitle">Last updated: June 2026</p>
+
+    <h2>Introduction</h2>
+    <p>
+      <strong>Yizkor (יזכור)</strong> is a web app and PWA for Jewish memorial prayers.
+      Your privacy matters to us. This policy explains what data (if any) is collected when you use the app.
+    </p>
+
+    <h2>Data You Enter</h2>
+    <p>
+      The app lets you enter the name of the deceased, parent name, gender, and date of passing
+      in order to display personalized prayers. This data:
+    </p>
+    <ul>
+      <li>Is stored <strong>in your browser only</strong> (Redux state / localStorage) and is never sent to any server.</li>
+      <li>Can be voluntarily shared via a URL that encodes the data in compressed Base64 format (LZ-string) — sharing happens directly between users, with no server involvement.</li>
+      <li>Is erased when you close the browser or clear site data.</li>
+    </ul>
+
+    <h2>Data We Do Not Collect</h2>
+    <p>Yizkor does <strong>not</strong> collect:</p>
+    <ul>
+      <li>Personal identifiers (name, email, phone number)</li>
+      <li>Location data</li>
+      <li>Usage analytics, tracking, or cookies</li>
+      <li>Financial information</li>
+    </ul>
+    <p>The app contains <strong>no advertisements</strong> and does not sell data to third parties.</p>
+
+    <h2>NFC Access (Android)</h2>
+    <p>
+      The optional NFC tag-writing feature requests access to the device's NFC hardware.
+      This is used solely to write the Yizkor URL to an NFC tag — no other NFC data is read or stored.
+    </p>
+
+    <h2>Third-Party Services</h2>
+    <p>
+      The app is hosted on Amazon CloudFront and Amazon S3.
+      Amazon's servers may log standard HTTP request data (IP address, access time, URL) per
+      <a href="https://aws.amazon.com/privacy/">AWS's privacy policy</a>.
+      We do not have access to or use those logs.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      The app is not directed at children under 13, and we do not knowingly collect information from children.
+    </p>
+
+    <h2>Changes to This Policy</h2>
+    <p>
+      If we update this policy, we will change the "Last updated" date at the top of this page.
+      Continued use of the app after a change constitutes acceptance of the updated policy.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Privacy questions: <a href="mailto:zwickelg@gmail.com">zwickelg@gmail.com</a>
+    </p>
+  </div>
+
+</body>
+</html>
