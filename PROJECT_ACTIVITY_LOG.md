@@ -20,6 +20,7 @@ Users enter the name/gender/details of a deceased person → the app guides them
 
 | Hash | Date | Summary |
 |------|------|---------|
+| `9916cb8` | 2026-12-06 | Replace prayer texts with openly licensed sources (MAM, Wikisource, Sefaria); nusach-specific credits; deployed |
 | `f5f23df` | 2026-06-28 | Change splash text to "התחל" |
 | `d496126` | 2026-06-28 | Skip splash screen when opening shared WhatsApp link |
 | `0792669` | 2026-06-28 | Add splash screen: tap to enter triggers fullscreen |
@@ -180,8 +181,8 @@ bubblewrap build
 **GitHub:** `https://github.com/zwickelg/izkor` — branch `main`, fully committed and pushed.
 
 **Recent completed work (this session):**
-- **Psalms text replaced with MAM (2026-12-06, not yet committed):** All 7 `PrayerThilim*.tsx` (Ps 16, 17, 33, 72, 91, 104, 130) regenerated from *Miqra according to the Masorah* (CC BY-SA 4.0, source `bdenckla/MAM-basics` → `MAM-simple/json-vtrad-mam/Ps.json`). App style: no cantillation/meteg, maqaf → space, qere only, divine name `יְיָ`/`לַיָי`. Fixed ~20 typos of the old text (e.g. תִרְמֹשׂ, אֶחֱזֶה, הַיּוֹם). Attribution line (Wikisource + CC BY-SA link) added at bottom of `PrayerEnd.tsx` (shown in app + print).
-- **Kaddish + El Male Rahamim replaced with open sources (2026-12-06, not yet committed):** Kaddish Yatom (both nusachim) and Ashkenazi El Male Rahamim from Hebrew Wikisource (CC BY-SA 4.0); Sephardic Hashkava (male/female) from Sefaria Siddur Edot HaMizrach "Shaliehsaboo Edition" (CC0). User decisions: El Male uses Wikisource wording (`עַל כַּנְפֵי`, `שֶׁנָּדְבוּ`); Sephardic Kaddish keeps `וּגְאֻלָּה` + `עַמּוֹ`; inline congregational `אמן` responses removed; divine name `יְיָ` everywhere (Hashkava previously used `אֲדֹנָי`). Credit line in `PrayerEnd.tsx` now lists all sources. Avoid Torat Emet texts on Sefaria (CC BY-NC).
+- **Psalms text replaced with MAM (2026-12-06, commit `9916cb8`, deployed):** All 7 `PrayerThilim*.tsx` (Ps 16, 17, 33, 72, 91, 104, 130) regenerated from *Miqra according to the Masorah* (CC BY-SA 4.0, source `bdenckla/MAM-basics` → `MAM-simple/json-vtrad-mam/Ps.json`). App style: no cantillation/meteg, maqaf → space, qere only, divine name `יְיָ`/`לַיָי`. Fixed ~20 typos of the old text (e.g. תִרְמֹשׂ, אֶחֱזֶה, הַיּוֹם). Attribution line (Wikisource + CC BY-SA link) added at bottom of `PrayerEnd.tsx` (shown in app + print).
+- **Kaddish + El Male Rahamim replaced with open sources (2026-12-06, commit `9916cb8`, deployed):** Kaddish Yatom (both nusachim) and Ashkenazi El Male Rahamim from Hebrew Wikisource (CC BY-SA 4.0); Sephardic Hashkava (male/female) from Sefaria Siddur Edot HaMizrach "Shaliehsaboo Edition" (CC0). User decisions: El Male uses Wikisource wording (`עַל כַּנְפֵי`, `שֶׁנָּדְבוּ`); Sephardic Kaddish keeps `וּגְאֻלָּה` + `עַמּוֹ`; inline congregational `אמן` responses removed; divine name `יְיָ` everywhere (Hashkava previously used `אֲדֹנָי`). Credit line in `PrayerEnd.tsx` now lists all sources. Avoid Torat Emet texts on Sefaria (CC BY-NC).
 - **Grave location + Waze:** Added geolocation button ("שמור מיקום נוכחי") to MainForm; `graveLocation` stored in Redux and serialized into shared URL; Waze icon (official SVG from uxwing.com) shown in PrayerDetails when location is set; clicking opens Waze navigation to coordinates.
 - **Fullscreen (TWA/Android):** `requestFullscreen()` is called on navigation from MainForm and PrayerDetails. TWA stays `display: "standalone"` (fullscreen mode caused Android nav bar to disappear). Splash screen on app open triggers fullscreen on first tap; skipped for shared WhatsApp links. Death date fields now start empty (no default to today).
 - **Splash screen:** Logo + "יזכור" + pulsing "התחל". Tap → fullscreen + fade out. Not shown on print page or shared links.
@@ -206,7 +207,7 @@ bubblewrap build
 **Deployment:**
 - AWS CLI at `C:\Program Files\Amazon\AWSCLIV2\aws.exe`
 - S3 bucket: `izkor`; CloudFront distribution: `E32DMA5MLELYS2`
-- IAM user `galit-cloude` (note spelling) — credentials valid 12 hours after `aws login`
+- IAM user `galit-claude` (account `471924179650`; sign in as "IAM user", not root) — credentials valid 12 hours after `aws login`
 - `npm run deploy` = build + S3 sync + CloudFront invalidation
 
 **To rebuild APK:**
@@ -231,4 +232,4 @@ bubblewrap build
 
 ---
 
-*Last updated: 2026-07-10*
+*Last updated: 2026-12-06*
